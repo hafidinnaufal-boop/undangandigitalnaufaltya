@@ -11,10 +11,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Elemen Audio Musik Latar -->
-<audio id="bgMusic" loop preload="auto">
-    <source src="music.mp3" type="audio/mpeg">
-    Browser Anda tidak mendukung elemen audio.
-</audio>
+    <audio id="bgMusic" loop preload="auto">
+        <source src="music.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
 
     <script>
         tailwind.config = {
@@ -132,12 +132,13 @@
         </div>
     </div>
 
-    <!-- ==================== TOMBOL GENERATOR UNDANGAN (MODE PENGIRIM) ==================== -->
-    <button id="openGeneratorBtn" title="Buka Generator Link Undangan" class="fixed top-5 left-5 z-40 px-3.5 py-2.5 rounded-full bg-white/90 backdrop-blur-md border border-skyPastel-300 shadow-lg flex items-center gap-2 text-skyPastel-800 hover:bg-skyPastel-100 transition-all cursor-pointer text-xs font-semibold">
+    <!-- ==================== TOMBOL PANEL PENGIRIM & MODERASI (MODE ADMIN) ==================== -->
+    <button id="openGeneratorBtn" title="Buka Panel Link & Moderasi Ucapan" class="fixed top-5 left-5 z-40 px-3.5 py-2.5 rounded-full bg-white/90 backdrop-blur-md border border-skyPastel-300 shadow-lg flex items-center gap-2 text-skyPastel-800 hover:bg-skyPastel-100 transition-all cursor-pointer text-xs font-semibold">
         <svg class="w-4 h-4 text-skyPastel-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
         </svg>
-        <span>Generator Undangan</span>
+        <span>Panel Pengirim</span>
     </button>
 
     <!-- ==================== TOMBOL MUSIK MENGAMBANG ==================== -->
@@ -351,7 +352,6 @@
             </div>
         </section>
 
-
         <!-- ==================== 5. AMPLOP DIGITAL / TANDA KASIH ==================== -->
         <section id="kado" class="px-6 py-16 bg-skyPastel-50/70 border-t border-skyPastel-100 text-center reveal">
             <p class="text-xs uppercase tracking-[0.25em] text-skyPastel-500 font-semibold mb-1">Amplop Digital</p>
@@ -371,7 +371,7 @@
                     <p class="text-xs text-skyPastel-200 mb-1">Nomor Rekening</p>
                     <p class="font-mono text-lg sm:text-xl font-semibold tracking-wider mb-1">0310656615</p>
                     <p class="text-xs text-skyPastel-100 mb-5">a.n. Hafidin Naufal</p>
-                    <button onclick="copyToClipboard('8740291845', 'Nomor rekening berhasil disalin.')" class="w-full py-2.5 px-4 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/25 text-white text-xs font-medium flex items-center justify-center gap-2 transition-all cursor-pointer">
+                    <button onclick="copyToClipboard('0310656615', 'Nomor rekening berhasil disalin.')" class="w-full py-2.5 px-4 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/25 text-white text-xs font-medium flex items-center justify-center gap-2 transition-all cursor-pointer">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
                         </svg>
@@ -389,7 +389,7 @@
                     <p class="text-xs text-skyPastel-100 mb-1">Nomor Rekening</p>
                     <p class="font-mono text-lg sm:text-xl font-semibold tracking-wider mb-1">1111707449</p>
                     <p class="text-xs text-skyPastel-50 mb-5">a.n. Prapti Setyaningsih</p>
-                    <button onclick="copyToClipboard('1320019283746', 'Nomor rekening berhasil disalin.')" class="w-full py-2.5 px-4 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/25 text-white text-xs font-medium flex items-center justify-center gap-2 transition-all cursor-pointer">
+                    <button onclick="copyToClipboard('1111707449', 'Nomor rekening berhasil disalin.')" class="w-full py-2.5 px-4 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/25 text-white text-xs font-medium flex items-center justify-center gap-2 transition-all cursor-pointer">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
                         </svg>
@@ -440,7 +440,7 @@
                     </button>
                 </form>
 
-                <!-- Daftar Ucapan Masuk -->
+                <!-- Daftar Ucapan Masuk (Hanya yang Dipilih untuk Ditampilkan) -->
                 <div class="flex items-center justify-between mb-3 px-1">
                     <h4 class="font-serif font-semibold text-base text-skyPastel-900">Doa &amp; Ucapan Masuk</h4>
                     <span id="wishCountBadge" class="text-[11px] font-semibold bg-skyPastel-100 text-skyPastel-800 px-3 py-1 rounded-full">0 Ucapan</span>
@@ -493,29 +493,58 @@
         </a>
     </nav>
 
-    <!-- ==================== MODAL GENERATOR LINK UNDANGAN ==================== -->
+    <!-- ==================== MODAL PANEL PENGIRIM & MODERASI UCAPAN ==================== -->
     <div id="generatorModal" class="hidden fixed inset-0 z-50 bg-skyPastel-900/75 backdrop-blur-sm flex items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-skyPastel-200 max-h-[88vh] flex flex-col">
             <div class="flex justify-between items-center border-b border-skyPastel-100 pb-3 mb-4">
                 <div>
-                    <h3 class="font-serif text-xl font-bold text-skyPastel-900">Generator Link Undangan</h3>
-                    <p class="text-xs text-skyPastel-600">Buat tautan undangan personal secara massal untuk tamu Anda</p>
+                    <h3 class="font-serif text-xl font-bold text-skyPastel-900">Panel Pengirim &amp; Admin</h3>
+                    <p class="text-xs text-skyPastel-600">Kelola tautan tamu undangan &amp; moderasi ucapan masuk</p>
                 </div>
                 <button id="closeGeneratorBtn" class="w-8 h-8 rounded-full bg-skyPastel-50 hover:bg-skyPastel-100 text-skyPastel-700 flex items-center justify-center font-bold text-lg cursor-pointer">&times;</button>
             </div>
 
-            <div class="mb-3">
-                <label for="bulkGuestInput" class="block text-xs font-semibold text-skyPastel-800 mb-1.5">Daftar Nama Tamu Undangan (satu nama per baris):</label>
-                <textarea id="bulkGuestInput" rows="4" class="w-full border border-skyPastel-200 rounded-2xl p-3 text-xs sm:text-sm text-skyPastel-900 focus:outline-none focus:border-skyPastel-500 bg-skyPastel-50/40" placeholder="Bapak Budi Santoso &amp; Ibu&#10;Ibu Dr. Siti Aminah&#10;Rekan Kerja Divisi Operasional">Bapak Budi Santoso &amp; Ibu
-Ibu Dr. Siti Aminah
-Rekan Kerja Divisi Operasional</textarea>
+            <!-- Navigasi Tab -->
+            <div class="grid grid-cols-2 gap-2 bg-skyPastel-50 p-1 rounded-2xl border border-skyPastel-200 mb-4">
+                <button id="tabLinksBtn" class="py-2 px-3 rounded-xl text-xs font-semibold bg-white text-skyPastel-900 shadow-sm transition-all cursor-pointer">
+                    Generator Link
+                </button>
+                <button id="tabModerationBtn" class="py-2 px-3 rounded-xl text-xs font-semibold text-skyPastel-600 hover:text-skyPastel-900 transition-all cursor-pointer flex items-center justify-center gap-1.5">
+                    <span>Moderasi Ucapan</span>
+                    <span id="adminTotalWishBadge" class="bg-skyPastel-200 text-skyPastel-900 text-[10px] px-1.5 py-0.5 rounded-full">0</span>
+                </button>
             </div>
 
-            <button id="generateLinksBtn" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-skyPastel-600 to-skyPastel-800 hover:from-skyPastel-700 hover:to-skyPastel-900 text-white text-xs font-semibold tracking-wide shadow-md transition-all cursor-pointer mb-4">
-                Buat Daftar Link Undangan
-            </button>
+            <!-- Konten Tab 1: Generator Link Undangan -->
+            <div id="tabLinksContent" class="flex flex-col flex-1 overflow-hidden">
+                <div class="mb-3">
+                    <label for="bulkGuestInput" class="block text-xs font-semibold text-skyPastel-800 mb-1.5">Daftar Nama Tamu Undangan (satu nama per baris):</label>
+                    <textarea id="bulkGuestInput" rows="4" class="w-full border border-skyPastel-200 rounded-2xl p-3 text-xs sm:text-sm text-skyPastel-900 focus:outline-none focus:border-skyPastel-500 bg-skyPastel-50/40" placeholder="Bapak Budi Santoso &amp; Ibu&#10;Ibu Dr. Siti Aminah&#10;Rekan Kerja Divisi Operasional">Bapak Budi Santoso &amp; Ibu
+Ibu Dr. Siti Aminah
+Rekan Kerja Divisi Operasional</textarea>
+                </div>
 
-            <div id="generatedLinksContainer" class="space-y-2.5 overflow-y-auto pr-1 flex-1"></div>
+                <button id="generateLinksBtn" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-skyPastel-600 to-skyPastel-800 hover:from-skyPastel-700 hover:to-skyPastel-900 text-white text-xs font-semibold tracking-wide shadow-md transition-all cursor-pointer mb-4">
+                    Buat Daftar Link Undangan
+                </button>
+
+                <div id="generatedLinksContainer" class="space-y-2.5 overflow-y-auto pr-1 flex-1"></div>
+            </div>
+
+            <!-- Konten Tab 2: Moderasi Ucapan -->
+            <div id="tabModerationContent" class="hidden flex-col flex-1 overflow-hidden">
+                <div class="flex items-center justify-between bg-skyPastel-50/80 border border-skyPastel-200 rounded-2xl px-3.5 py-2.5 mb-3">
+                    <p id="moderationSummaryText" class="text-[11px] font-medium text-skyPastel-800">0 tampil • 0 disembunyikan</p>
+                    <div class="flex gap-1.5">
+                        <button onclick="setAllWishesVisibility(true)" class="px-2 py-1 rounded-lg bg-emerald-100 hover:bg-emerald-200 text-emerald-800 text-[10px] font-semibold cursor-pointer transition">Tampilkan Semua</button>
+                        <button onclick="setAllWishesVisibility(false)" class="px-2 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-700 text-[10px] font-semibold cursor-pointer transition">Sembunyikan Semua</button>
+                    </div>
+                </div>
+
+                <div id="moderationListContainer" class="space-y-2.5 overflow-y-auto pr-1 flex-1">
+                    <!-- Daftar ucapan untuk dimoderasi dirender lewat JS -->
+                </div>
+            </div>
         </div>
     </div>
 
@@ -531,7 +560,7 @@ Rekan Kerja Divisi Operasional</textarea>
         // 2. Musik Latar Menggunakan File Audio MP3
         let isPlaying = false;
         const bgMusic = document.getElementById('bgMusic');
-        bgMusic.volume = 0.6; // Mengatur volume (0.0 sampai 1.0)
+        bgMusic.volume = 0.6;
 
         function toggleMusic(forcePlay = false) {
             const iconOn = document.getElementById('musicIconOn');
@@ -554,11 +583,12 @@ Rekan Kerja Divisi Operasional</textarea>
         }
 
         document.getElementById('musicToggleBtn').addEventListener('click', () => toggleMusic());
+
         // 3. Tombol Buka Undangan
         document.getElementById('openInvitationBtn').addEventListener('click', () => {
             const overlay = document.getElementById('coverOverlay');
             overlay.classList.add('-translate-y-full', 'opacity-0', 'pointer-events-none');
-            toggleMusic(true); // Otomatis nyalakan musik lembut saat undangan dibuka
+            toggleMusic(true);
         });
 
         // 4. Hitung Mundur (Countdown Timer) menuju 25 Desember 2026
@@ -628,11 +658,38 @@ Rekan Kerja Divisi Operasional</textarea>
         window.addEventListener('scroll', revealOnScroll);
         revealOnScroll();
 
-        // 7. Logika Panel Generator Link Undangan & Pratinjau Nama Tamu
+        // 7. Logika Panel Pengirim (Tab Generator Link & Tab Moderasi Ucapan)
         const generatorModal = document.getElementById('generatorModal');
         const openGeneratorBtn = document.getElementById('openGeneratorBtn');
         const closeGeneratorBtn = document.getElementById('closeGeneratorBtn');
         const generateLinksBtn = document.getElementById('generateLinksBtn');
+
+        const tabLinksBtn = document.getElementById('tabLinksBtn');
+        const tabModerationBtn = document.getElementById('tabModerationBtn');
+        const tabLinksContent = document.getElementById('tabLinksContent');
+        const tabModerationContent = document.getElementById('tabModerationContent');
+
+        function switchAdminTab(tabName) {
+            if (tabName === 'links') {
+                tabLinksBtn.className = 'py-2 px-3 rounded-xl text-xs font-semibold bg-white text-skyPastel-900 shadow-sm transition-all cursor-pointer';
+                tabModerationBtn.className = 'py-2 px-3 rounded-xl text-xs font-semibold text-skyPastel-600 hover:text-skyPastel-900 transition-all cursor-pointer flex items-center justify-center gap-1.5';
+                tabLinksContent.classList.remove('hidden');
+                tabLinksContent.classList.add('flex');
+                tabModerationContent.classList.add('hidden');
+                tabModerationContent.classList.remove('flex');
+            } else {
+                tabModerationBtn.className = 'py-2 px-3 rounded-xl text-xs font-semibold bg-white text-skyPastel-900 shadow-sm transition-all cursor-pointer flex items-center justify-center gap-1.5';
+                tabLinksBtn.className = 'py-2 px-3 rounded-xl text-xs font-semibold text-skyPastel-600 hover:text-skyPastel-900 transition-all cursor-pointer';
+                tabModerationContent.classList.remove('hidden');
+                tabModerationContent.classList.add('flex');
+                tabLinksContent.classList.add('hidden');
+                tabLinksContent.classList.remove('flex');
+                renderModerationList();
+            }
+        }
+
+        tabLinksBtn.addEventListener('click', () => switchAdminTab('links'));
+        tabModerationBtn.addEventListener('click', () => switchAdminTab('moderation'));
 
         // Buka otomatis jika URL memiliki parameter ?admin=true
         if (urlParams.get('admin') === 'true') {
@@ -642,6 +699,7 @@ Rekan Kerja Divisi Operasional</textarea>
         openGeneratorBtn.addEventListener('click', () => {
             generatorModal.classList.remove('hidden');
             renderGeneratedLinks();
+            renderModerationList();
         });
 
         closeGeneratorBtn.addEventListener('click', () => {
@@ -682,8 +740,8 @@ Rekan Kerja Divisi Operasional</textarea>
                 const infoDiv = document.createElement('div');
                 infoDiv.className = 'truncate';
                 infoDiv.innerHTML = `
-                    <p class="font-semibold text-xs sm:text-sm text-skyPastel-900 truncate">${name}</p>
-                    <p class="text-[11px] text-skyPastel-600 truncate">${fullLink}</p>
+                    <p class="font-semibold text-xs sm:text-sm text-skyPastel-900 truncate">${escapeHTML(name)}</p>
+                    <p class="text-[11px] text-skyPastel-600 truncate">${escapeHTML(fullLink)}</p>
                 `;
 
                 const actionsDiv = document.createElement('div');
@@ -717,21 +775,31 @@ Rekan Kerja Divisi Operasional</textarea>
         }
 
         generateLinksBtn.addEventListener('click', renderGeneratedLinks);
-        renderGeneratedLinks();
-        // 8. Logika Buku Tamu / Ucapan Selamat (LocalStorage)
+
+        // 8. Logika Buku Tamu & Moderasi Ucapan (LocalStorage)
         const WISH_STORAGE_KEY = 'wedding_wishes_naufal_tya_2026';
 
-        // Otomatis isi kolom nama jika tamu membuka tautan personal (?to=...)
         if (guestParam) {
             document.getElementById('wishName').value = guestParam;
         }
 
-        // Ucapan awal bawaan
         const defaultWishes = [];
 
         function getWishes() {
             const saved = localStorage.getItem(WISH_STORAGE_KEY);
-            return saved ? JSON.parse(saved) : defaultWishes;
+            const list = saved ? JSON.parse(saved) : defaultWishes;
+            // Pastikan data lama otomatis memiliki status visible: true dan id unik
+            return list.map((item, idx) => ({
+                ...item,
+                id: item.id || `wish_${idx}_${item.time}`,
+                visible: item.visible !== undefined ? item.visible : true
+            }));
+        }
+
+        function saveWishes(wishes) {
+            localStorage.setItem(WISH_STORAGE_KEY, JSON.stringify(wishes));
+            renderWishes();
+            renderModerationList();
         }
 
         function escapeHTML(str) {
@@ -740,15 +808,24 @@ Rekan Kerja Divisi Operasional</textarea>
             return div.innerHTML;
         }
 
+        // Render ucapan publik (Hanya yang status visible === true)
         function renderWishes() {
-            const wishes = getWishes();
+            const allWishes = getWishes();
+            const visibleWishes = allWishes.filter(item => item.visible === true);
             const container = document.getElementById('wishListContainer');
             const badge = document.getElementById('wishCountBadge');
+            const adminBadge = document.getElementById('adminTotalWishBadge');
 
-            badge.textContent = `${wishes.length} Ucapan`;
+            badge.textContent = `${visibleWishes.length} Ucapan`;
+            if (adminBadge) adminBadge.textContent = allWishes.length;
             container.innerHTML = '';
 
-            wishes.forEach(item => {
+            if (visibleWishes.length === 0) {
+                container.innerHTML = '<p class="text-xs text-center text-skyPastel-500 py-6 bg-skyPastel-50/40 rounded-2xl border border-dashed border-skyPastel-200">Belum ada ucapan yang ditampilkan.</p>';
+                return;
+            }
+
+            visibleWishes.forEach(item => {
                 let statusBadgeClass = 'bg-emerald-100 text-emerald-800 border-emerald-200';
                 if (item.attendance === 'Masih Ragu') {
                     statusBadgeClass = 'bg-amber-100 text-amber-800 border-amber-200';
@@ -774,6 +851,90 @@ Rekan Kerja Divisi Operasional</textarea>
             });
         }
 
+        // Render daftar ucapan di Panel Admin untuk dipilih tampil / disembunyikan
+        function renderModerationList() {
+            const allWishes = getWishes();
+            const container = document.getElementById('moderationListContainer');
+            const summaryText = document.getElementById('moderationSummaryText');
+            if (!container) return;
+
+            const visibleCount = allWishes.filter(w => w.visible).length;
+            const hiddenCount = allWishes.length - visibleCount;
+            summaryText.textContent = `${visibleCount} tampil • ${hiddenCount} disembunyikan`;
+
+            container.innerHTML = '';
+
+            if (allWishes.length === 0) {
+                container.innerHTML = '<p class="text-xs text-center text-skyPastel-500 py-8">Belum ada ucapan masuk dari tamu undangan.</p>';
+                return;
+            }
+
+            allWishes.forEach((item, index) => {
+                const isVisible = item.visible === true;
+                const card = document.createElement('div');
+                card.className = `p-3.5 rounded-2xl border transition-all ${
+                    isVisible 
+                    ? 'bg-white border-skyPastel-200 shadow-sm' 
+                    : 'bg-slate-100/80 border-slate-200 opacity-75'
+                }`;
+
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-2 mb-1.5">
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-1.5">
+                                <p class="font-semibold text-xs sm:text-sm text-skyPastel-900 truncate">${escapeHTML(item.name)}</p>
+                                <span class="text-[10px] px-2 py-0.5 rounded-full font-semibold ${
+                                    isVisible 
+                                    ? 'bg-emerald-100 text-emerald-800' 
+                                    : 'bg-slate-200 text-slate-600'
+                                }">
+                                    ${isVisible ? 'Ditampilkan' : 'Disembunyikan'}
+                                </span>
+                            </div>
+                            <p class="text-[10px] text-skyPastel-500">${escapeHTML(item.time)} • ${escapeHTML(item.attendance)}</p>
+                        </div>
+                    </div>
+                    <p class="text-xs text-skyPastel-800 leading-relaxed mb-3 bg-skyPastel-50/50 p-2.5 rounded-xl border border-skyPastel-100">${escapeHTML(item.message)}</p>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+                            <input type="checkbox" ${isVisible ? 'checked' : ''} onchange="toggleWishVisibility(${index})" class="w-4 h-4 rounded accent-skyPastel-600 cursor-pointer">
+                            <span class="text-[11px] font-semibold text-skyPastel-800">Tampilkan di Undangan</span>
+                        </label>
+                        <button onclick="deleteWish(${index})" class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-[11px] font-semibold transition cursor-pointer">
+                            Hapus
+                        </button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function toggleWishVisibility(index) {
+            const wishes = getWishes();
+            if (wishes[index]) {
+                wishes[index].visible = !wishes[index].visible;
+                saveWishes(wishes);
+                showToast(wishes[index].visible ? 'Ucapan ditampilkan di undangan.' : 'Ucapan disembunyikan.');
+            }
+        }
+
+        function setAllWishesVisibility(state) {
+            const wishes = getWishes();
+            if (wishes.length === 0) return;
+            const updated = wishes.map(w => ({ ...w, visible: state }));
+            saveWishes(updated);
+            showToast(state ? 'Semua ucapan ditampilkan.' : 'Semua ucapan disembunyikan.');
+        }
+
+        function deleteWish(index) {
+            const wishes = getWishes();
+            if (wishes[index]) {
+                wishes.splice(index, 1);
+                saveWishes(wishes);
+                showToast('Ucapan berhasil dihapus.');
+            }
+        }
+
         document.getElementById('wishForm').addEventListener('submit', function(e) {
             e.preventDefault();
 
@@ -787,22 +948,24 @@ Rekan Kerja Divisi Operasional</textarea>
             });
 
             const newWish = {
+                id: 'wish_' + Date.now(),
                 name: nameInput.value.trim(),
                 attendance: attendanceInput.value,
                 message: messageInput.value.trim(),
-                time: formattedTime
+                time: formattedTime,
+                visible: true // Otomatis tampil; ubah ke false jika ingin ditinjau dulu sebelum tampil
             };
 
             const currentWishes = getWishes();
             currentWishes.unshift(newWish);
-            localStorage.setItem(WISH_STORAGE_KEY, JSON.stringify(currentWishes));
+            saveWishes(currentWishes);
 
             messageInput.value = '';
-            renderWishes();
             showToast('Terima kasih! Ucapan Anda berhasil dikirim.');
         });
 
-        // Render daftar ucapan saat halaman pertama kali dimuat
+        // Inisialisasi tampilan awal
+        renderGeneratedLinks();
         renderWishes();
     </script>
 </body>
